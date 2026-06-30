@@ -1,0 +1,582 @@
+---
+
+name: viral-product
+description: Audit and improve product positioning, landing pages, pricing, copy, design, conversion flow, metadata, and social sharing assets using viral product principles.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# Viral Product Skill
+
+Use this skill when asked to:
+
+* Create a viral product plan
+* Improve a landing page
+* Rewrite marketing copy
+* Improve pricing
+* Improve product positioning
+* Refactor homepage marketing sections
+* Improve CTA copy
+* Audit a SaaS or digital product
+* Improve OG and social sharing content
+
+## Main objective
+
+Inspect the current project, create a clear improvement plan, and directly update the marketing pages.
+
+Do not only provide advice.
+
+Do not stop after creating a plan.
+
+Modify the actual project files.
+
+## Workflow
+
+### 1. Inspect the project
+
+Detect the framework and locate:
+
+* Homepage
+* Landing pages
+* Header
+* Footer
+* Pricing section
+* CTA components
+* Testimonials
+* Founder section
+* SEO metadata
+* Open Graph metadata
+* Social sharing images
+* Product screenshots or demos
+
+### 2. Understand the product
+
+Determine:
+
+* What the product does
+* Who it is for
+* The main customer problem
+* The main result customers receive
+* The strongest differentiator
+* The current pricing model
+* The current primary CTA
+
+If information is missing, infer it from the codebase, existing copy, README, metadata, and product UI.
+
+### 3. Create the plan
+
+Create:
+
+`docs/viral-product-plan.md`
+
+Include:
+
+* Current positioning
+* Main customer pain
+* Main human desire
+* Product description under 10 words
+* One core promise
+* Five headline options
+* Selected headline
+* Primary CTA
+* Pricing recommendation
+* Landing page structure
+* OG image concept
+* Required proof and testimonials
+* Copy changes
+* Design changes
+* Implementation checklist
+
+### 4. Create the audit
+
+Create:
+
+`docs/viral-product-audit.md`
+
+Score every rule from 1 to 5.
+
+Use this table:
+
+| Rule                           | Score | Problem | Fix |
+| ------------------------------ | ----: | ------- | --- |
+| No free plan                   |       |         |     |
+| Three colors                   |       |         |     |
+| Numbers instead of adjectives  |       |         |     |
+| Shareable footer               |       |         |     |
+| Strong OG image                |       |         |     |
+| One idea per screen            |       |         |     |
+| Simple headline                |       |         |     |
+| Hard paywall                   |       |         |     |
+| Product-specific copy          |       |         |     |
+| Product shown early            |       |         |     |
+| One core product purpose       |       |         |     |
+| Three pricing choices maximum  |       |         |     |
+| Connected to a current trend   |       |         |     |
+| Customer language              |       |         |     |
+| Visible founder                |       |         |     |
+| Pricing visible in header      |       |         |     |
+| Memorable headline             |       |         |     |
+| Emotional headline             |       |         |     |
+| Unique product experience      |       |         |     |
+| Hero sells the product         |       |         |     |
+| Empathy before selling         |       |         |     |
+| One CTA                        |       |         |     |
+| Memorable product name         |       |         |     |
+| Human outcome                  |       |         |     |
+| Product preview before payment |       |         |     |
+| No weak words                  |       |         |     |
+| No unnecessary subscription    |       |         |     |
+| Clear CTA action               |       |         |     |
+| Testimonials                   |       |         |     |
+| Description under 10 words     |       |         |     |
+| Premium positioning            |       |         |     |
+
+Also include:
+
+* Biggest conversion problem
+* Biggest clarity problem
+* Biggest trust problem
+* Biggest design problem
+* Fastest improvement
+
+## Viral product rules
+
+### 1. Do not use a free plan as the main offer
+
+Prefer:
+
+* Paid access
+* One-time payment
+* Credits
+* Paid trial
+* Interactive demo
+* Sample result
+* Limited preview
+
+A preview is allowed.
+
+A permanent free plan should not be the primary offer.
+
+### 2. Use three main colors
+
+Use:
+
+* White or near-white background
+* Black or near-black text
+* One accent color
+
+The main CTA should use the accent color.
+
+Remove unnecessary gradients and competing colors.
+
+### 3. Use numbers instead of adjectives
+
+Replace:
+
+* Fast
+* Powerful
+* Easy
+* Better
+* Advanced
+
+With measurable claims such as:
+
+* Save 4 hours every week
+* Generate 30 ideas in 60 seconds
+* Create a full product plan in 10 minutes
+
+Do not invent numbers without evidence.
+
+Use realistic placeholders when proof is unavailable.
+
+### 4. Create a memorable footer
+
+End the page with:
+
+* One strong sentence
+* One primary CTA
+* No unnecessary links competing with the CTA
+
+The final sentence should be easy to remember or share.
+
+### 5. Treat the OG image like a video thumbnail
+
+The OG image should contain:
+
+* Large readable headline
+* Clear product result
+* Strong contrast
+* Product screenshot when possible
+* Minimal text
+* One emotional hook
+
+Update OG metadata and image references where possible.
+
+### 6. Show one idea per screen
+
+Each section must communicate one message.
+
+Suggested order:
+
+1. Hero
+2. Product demonstration
+3. Customer problem
+4. Main result
+5. Proof
+6. Pricing
+7. FAQ
+8. Final CTA
+
+### 7. Use a simple headline
+
+The headline must be understandable immediately.
+
+Avoid:
+
+* AI-powered platform
+* End-to-end solution
+* Unlock productivity
+* Streamline workflows
+* Transform your business
+
+Use clear language describing the result.
+
+### 8. Use a hard paywall
+
+Do not require long onboarding before payment.
+
+Preferred flow:
+
+1. Show the result
+2. Show a demo or preview
+3. Show pricing
+4. Ask for payment
+5. Collect detailed information
+
+### 9. Write product-specific copy
+
+Remove generic copy that competitors could reuse.
+
+Include:
+
+* Specific customer pain
+* Real workflow
+* Founder opinion
+* Concrete result
+* Clear before and after
+
+### 10. Show the product early
+
+Place one of these near the hero:
+
+* Screenshot
+* Demo
+* Interactive preview
+* Example output
+* Before and after
+* Sample report
+
+Do not hide the product below long text sections.
+
+### 11. Sell one main thing
+
+Choose one primary promise.
+
+Do not position the product as solving every problem.
+
+Repeat the same main outcome throughout the page.
+
+### 12. Use three pricing choices maximum
+
+Use:
+
+* Good
+* Better
+* Best
+
+The middle option should be recommended.
+
+Prefer simple pricing cards over large comparison tables.
+
+### 13. Connect the product to an existing wave
+
+Use relevant trends only when they genuinely fit the product.
+
+Examples:
+
+* AI agents
+* Vibe coding
+* Automation
+* Solo founders
+* Founder-led marketing
+* AI search
+* One-person companies
+
+### 14. Use customer language
+
+Use language found in:
+
+* Testimonials
+* Reviews
+* Support messages
+* Existing customer emails
+* Sales calls
+* FAQs
+* User feedback
+
+Do not invent customer quotes.
+
+### 15. Show the founder
+
+Add a founder section containing:
+
+* Founder name
+* Photo or video placeholder
+* Why the product was created
+* The problem the founder experienced
+* Why this product is different
+
+### 16. Make pricing visible
+
+Add a Pricing link to the main header.
+
+Pricing should not be hidden.
+
+### 17. Create a memorable headline
+
+Generate at least five headline options.
+
+Select the one that is:
+
+* Short
+* Specific
+* Emotional
+* Easy to repeat
+* Focused on the result
+
+### 18. Use emotional copy
+
+The visitor should feel:
+
+* Understood
+* Curious
+* Excited
+* Relieved
+* Confident
+
+Do not rely only on feature descriptions.
+
+### 19. Add something surprising
+
+Add one distinctive element such as:
+
+* Interactive result
+* Live demo
+* Strong comparison
+* Before and after
+* Founder video
+* Contrarian claim
+* Public teardown
+* Unique product output
+
+### 20. Make the hero sell the product
+
+The hero must explain:
+
+* What the product is
+* Who it is for
+* What result it creates
+* What the user should do next
+
+Include:
+
+* Headline
+* Subheadline
+* Product visual
+* One CTA
+* Proof or pricing signal
+
+### 21. Show empathy before selling
+
+Describe the customer problem clearly before listing features.
+
+The visitor should feel that the product understands their situation.
+
+### 22. Use one primary CTA
+
+Use the same main action throughout the page.
+
+Avoid mixing:
+
+* Get Started
+* Learn More
+* Book Demo
+* Try Now
+* Contact Us
+* Join Waitlist
+
+Choose one action.
+
+### 23. Use a memorable product name
+
+Evaluate whether the name is:
+
+* Easy to pronounce
+* Easy to spell
+* Easy to remember
+* Connected to the product
+
+Do not rename the product automatically.
+
+Suggest alternatives only when the current name is weak.
+
+### 24. Sell a human desire
+
+Connect features to:
+
+* More money
+* More time
+* Less pain
+* More status
+* More confidence
+* Faster progress
+
+Do not sell features without explaining the result.
+
+### 25. Let visitors experience the product
+
+Allow visitors to see value before paying through:
+
+* Demo
+* Example output
+* Interactive preview
+* Sample report
+* Public template
+* Product walkthrough
+
+This should not become a permanent free plan.
+
+### 26. Remove weak words
+
+Remove or replace:
+
+* Most
+* Many
+* Usually
+* Very
+* Really
+* Powerful
+* Seamless
+* Robust
+* Innovative
+* Cutting-edge
+* Next-generation
+* All-in-one
+
+Use specific claims instead.
+
+### 27. Avoid subscriptions unless necessary
+
+Prefer:
+
+* One-time payment
+* Credits
+* Paid packages
+* Lifetime access
+* Usage-based pricing
+
+Use subscriptions only when there is ongoing value or recurring infrastructure cost.
+
+### 28. Make the CTA explain the next action
+
+Avoid:
+
+* Get Started
+* Learn More
+* Continue
+* Submit
+* Try Now
+
+Use:
+
+* Analyze My Website
+* Generate My Product Plan
+* Build My Roadmap
+* Create My Campaign
+* Buy the Launch Pack
+* See My Results
+
+### 29. Add proof before launch
+
+Use real testimonials where available.
+
+If testimonials are missing, add clear placeholders and document what is needed.
+
+Never invent fake testimonials, names, companies, or results.
+
+### 30. Explain the product in under 10 words
+
+Create one description under 10 words.
+
+Use it in:
+
+* Metadata
+* Hero support copy
+* Social preview
+* Product description
+* OG image
+
+### 31. Use premium positioning
+
+Do not compete only on price.
+
+Position the product through:
+
+* Faster results
+* Better focus
+* Better support
+* Stronger expertise
+* Higher-quality output
+* Clearer workflow
+* More complete outcome
+
+Do not change pricing without documenting the recommendation.
+
+## Required code changes
+
+Update the actual marketing pages.
+
+At minimum:
+
+1. Rewrite the hero headline
+2. Rewrite the hero subheadline
+3. Replace vague CTA text
+4. Use one main CTA
+5. Add Pricing to the header
+6. Show the product near the hero
+7. Simplify page colors
+8. Improve section structure
+9. Improve pricing
+10. Add testimonials or placeholders
+11. Add founder section or placeholder
+12. Improve the footer
+13. Update page title and meta description
+14. Update OG title and description
+15. Update social metadata
+16. Remove generic marketing language
+
+Preserve the existing framework and coding conventions.
+
+Do not rewrite unrelated application logic.
+
+Do not break existing functionality.
+
+## Final response
+
+After making changes, report:
+
+1. Files changed
+2. Main positioning change
+3. New headline
+4. New CTA
+5. New pricing structure
+6. Manual tasks remaining
+7. Recommended next improvement
